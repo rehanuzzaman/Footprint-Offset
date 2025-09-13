@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Footprint Offset - Bangladesh Carbon Calculator</title>
+    <link rel="stylesheet" href="styles/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <i class="fas fa-seedling"></i>
+                    <span>Footprint Offset</span>
+                </div>
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="#calculator" class="nav-link active">Calculator</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="./pages/documentation.html" class="nav-link">Documentation</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="./pages/credits.html" class="nav-link">Credits</a>
+                    </li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Offset Your Carbon Footprint</h1>
+                <p>Discover how many trees you need to plant to offset an average <b>Bangladeshi</b>'s carbon emissions</p>
+            </div>
+        </section>
+
+        <section id="calculator" class="calculator-section">
+            <div class="container">
+                <div class="calculator-card">
+                    <div class="info-banner">
+                        <i class="fas fa-info-circle"></i>
+                        <p>Based on average Bangladeshi carbon footprint: <strong>0.73 tons CO₂/year</strong> and <strong>73 years lifespan</strong></p>
+                    </div>
+
+                    <div class="tree-selection">
+                        <h2>Select Tree Species</h2>
+                        <select id="tree-select">
+                            <option value="">-- Choose a tree species --</option>
+                            <!-- Options will be populated by JavaScript -->
+                        </select>
+                        
+                        <div id="tree-info" class="tree-info hidden">
+                            <!-- Tree details will be displayed here -->
+                        </div>
+                    </div>
+
+                    <div class="results-section hidden" id="results-section">
+                        <h2>Results</h2>
+                        <div class="result-card">
+                            <p>To offset an average Bangladeshi's lifetime carbon footprint, you need to plant:</p>
+                            <div class="tree-count" id="tree-count">0</div>
+                            <p>trees of <span id="tree-type">this species</span></p>
+                        </div>
+                        
+                        <div class="breakdown">
+                            <h3>Carbon Absorption Breakdown</h3>
+                            <div class="breakdown-content">
+                                <div class="breakdown-item">
+                                    <span>Seedling Stage:</span>
+                                    <span id="seedling-absorption">0 kg CO₂</span>
+                                </div>
+                                <div class="breakdown-item">
+                                    <span>Growing Stage:</span>
+                                    <span id="growing-absorption">0 kg CO₂</span>
+                                </div>
+                                <div class="breakdown-item">
+                                    <span>Adult Stage:</span>
+                                    <span id="adult-absorption">0 kg CO₂</span>
+                                </div>
+                                <div class="breakdown-item total">
+                                    <span>Total per tree:</span>
+                                    <span id="total-absorption">0 kg CO₂</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>Made in association of Rehan & Shahana</p>
+            <p>ICCCAD Youth Fellow 2025</p>
+        </div>
+    </footer>
+
+    <script src="scripts/treeData.js"></script>
+    <script src="scripts/app.js"></script>
+</body>
+</html>

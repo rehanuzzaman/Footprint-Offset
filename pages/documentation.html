@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Documentation - Footprint Offset</title>
+    <link rel="stylesheet" href="../styles/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <i class="fas fa-seedling"></i>
+                    <span>Footprint Offset</span>
+                </div>
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="../index.html" class="nav-link">Calculator</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="documentation.html" class="nav-link active">Documentation</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="credits.html" class="nav-link">Credits</a>
+                    </li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Documentation</h1>
+                <p>Learn how we calculate carbon footprint offset for Bangladesh</p>
+            </div>
+        </section>
+
+        <section class="documentation-section">
+    <div class="container">
+        <div class="doc-content">
+            <div class="doc-card">
+                <h3>Calculation Methodology</h3>
+                <p>Our carbon footprint offset calculator is specifically designed for the Bangladeshi context, using local data and tree species information.</p>
+                
+                <h4>Carbon Footprint Data:</h4>
+                <ul>
+                    <li>Average annual carbon footprint in Bangladesh: <strong>0.73 metric tons CO₂</strong></li>
+                    <li>Average lifespan in Bangladesh: <strong>73 years</strong></li>
+                    <li>Lifetime carbon footprint: <strong>53.29 metric tons CO₂</strong> (0.73 × 73)</li>
+                </ul>
+                
+                <h4>USA Comparison:</h4>
+                <div class="comparison-table">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Metric</th>
+                                <th>Bangladesh</th>
+                                <th>United States</th>
+                                <th>Ratio (USA:BD)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Annual Carbon Footprint</td>
+                                <td>0.73 tons CO₂</td>
+                                <td>16 tons CO₂</td>
+                                <td>21.9x</td>
+                            </tr>
+                            <tr>
+                                <td>Average Lifespan</td>
+                                <td>73 years</td>
+                                <td>78 years</td>
+                                <td>1.07x</td>
+                            </tr>
+                            <tr>
+                                <td>Lifetime Footprint</td>
+                                <td>53.29 tons CO₂</td>
+                                <td>1,248 tons CO₂</td>
+                                <td>23.4x</td>
+                            </tr>
+                            <tr>
+                                <td>Trees Needed (Mango)</td>
+                                <td>45 trees</td>
+                                <td>1,040 trees</td>
+                                <td>23.1x</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                
+                <p>This comparison shows that the average American has a carbon footprint <strong>21.9 times larger</strong> than the average Bangladeshi, requiring significantly more trees to offset their lifetime emissions.</p>
+                
+                <h4>Calculation Formula:</h4>
+                <p>Trees needed = Lifetime carbon footprint / Total carbon absorption per tree</p>
+                <p>Where:</p>
+                <ul>
+                    <li>Lifetime carbon footprint = 53,290 kg CO₂ (53.29 tons × 1000)</li>
+                    <li>Total carbon absorption per tree = varies by species</li>
+                </ul>
+                
+                <h4>Tree Growth Stages:</h4>
+                <p>Each tree species has different carbon absorption rates during its three growth stages:</p>
+                <ol>
+                    <li><strong>Seedling stage</strong>: Young trees with lower absorption rates</li>
+                    <li><strong>Growing stage</strong>: Maturing trees with increasing absorption</li>
+                    <li><strong>Adult stage</strong>: Mature trees with peak absorption rates</li>
+                </ol>
+                
+                <p>The total carbon absorption is calculated over the tree's entire lifespan, considering the different rates at each stage.</p>
+                
+                <h4>Data Sources:</h4>
+                <ul>
+                    <li>Carbon footprint data: World Bank, Global Carbon Project</li>
+                    <li>Lifespan data: World Health Organization</li>
+                    <li>Tree absorption rates: Bangladesh Forest Research Institute, academic studies on tropical trees</li>
+                </ul>
+                
+                <h4>Limitations:</h4>
+                <p>This calculator provides an estimate based on average values. Actual carbon absorption can vary based on:</p>
+                <ul>
+                    <li>Soil quality and conditions</li>
+                    <li>Climate variations</li>
+                    <li>Tree health and maintenance</li>
+                    <li>Specific local environmental factors</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>Made with 💖 by ICCCAD Youth Fellows</p>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle for documentation page
+        document.addEventListener('DOMContentLoaded', function() {
+            const hamburger = document.querySelector('.hamburger');
+            const navMenu = document.querySelector('.nav-menu');
+            
+            if (hamburger) {
+                hamburger.addEventListener('click', function() {
+                    hamburger.classList.toggle('active');
+                    navMenu.classList.toggle('active');
+                });
+            }
+            
+            // Close mobile menu when clicking on a link
+            document.querySelectorAll('.nav-link').forEach(link => {
+                link.addEventListener('click', function() {
+                    hamburger.classList.remove('active');
+                    navMenu.classList.remove('active');
+                });
+            });
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Credits - Footprint Offset</title>
+    <link rel="stylesheet" href="../styles/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <i class="fas fa-seedling"></i>
+                    <span>Footprint Offset</span>
+                </div>
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="../index.html" class="nav-link">Calculator</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="documentation.html" class="nav-link">Documentation</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="credits.html" class="nav-link active">Credits</a>
+                    </li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Credits</h1>
+                <p>Meet the team behind Footprint Offset</p>
+            </div>
+        </section>
+
+        <section class="credits-section">
+            <div class="container">
+                <div class="team-grid">
+                    <div class="team-member">
+                        <div class="member-image">
+                            <i class="fas fa-user-circle"></i>
+                        </div>
+                        <h3>Rehanuz Zaman</h3>
+                        <p class="role">Youth Fellow</p>
+                        <p>International Centre for Climate Change and Development (ICCCAD)</p>
+                    </div>
+                    
+                    <div class="team-member">
+                        <div class="member-image">
+                            <i class="fas fa-user-circle"></i>
+                        </div>
+                        <h3>Shahana Alam</h3>
+                        <p class="role">Youth Fellow</p>
+                        <p>International Centre for Climate Change and Development (ICCCAD)</p>
+                    </div>
+                </div>
+
+                <div class="org-info">
+                    <br>
+                    <h3>About ICCCAD</h3>
+                    <p>The International Centre for Climate Change and Development (ICCCAD) is a leading research and capacity building organization based in Bangladesh. It focuses on climate change adaptation, policy advocacy, and nurturing the next generation of climate leaders through its youth fellowship program.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>Made with 💖 by ICCCAD Youth Fellows</p>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle for credits page
+        document.addEventListener('DOMContentLoaded', function() {
+            const hamburger = document.querySelector('.hamburger');
+            const navMenu = document.querySelector('.nav-menu');
+            
+            if (hamburger) {
+                hamburger.addEventListener('click', function() {
+                    hamburger.classList.toggle('active');
+                    navMenu.classList.toggle('active');
+                });
+            }
+            
+            // Close mobile menu when clicking on a link
+            document.querySelectorAll('.nav-link').forEach(link => {
+                link.addEventListener('click', function() {
+                    hamburger.classList.remove('active');
+                    navMenu.classList.remove('active');
+                });
+            });
+        });
+    </script>
+</body>
+</html>
