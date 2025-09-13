@@ -3,10 +3,7 @@
 A web application that calculates how many trees need to be planted to offset the carbon footprint of an average person in Bangladesh.
 
 ## 🌍 Live Demo
-[Add your live demo link here]
-
-## 📸 Screenshots
-[Add screenshots of your application here]
+https://rehanuzzaman.github.io/Footprint-Offset/
 
 ## ✨ Features
 
@@ -20,7 +17,7 @@ A web application that calculates how many trees need to be planted to offset th
 ## 🛠️ Installation
 
 To run this project locally:
-- git clone https://github.com/your-username/footprint-offset.git
+- git clone https://github.com/rehanuzzaman/footprint-offset.git
 - cd footprint-offset
 - python -m http.server 8000
 - npx http-server
